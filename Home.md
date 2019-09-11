@@ -35,6 +35,9 @@ Stock price analysis
 social graphs of the most popular users that tweet about your company or product
 
 Related sites
+
 https://snapbird.org/
+
 https://www.exporttweet.com/twitter-hashtag-analytics-report
+
 https://www.crunchbase.com/search/acquisitions(Stock prediction)
