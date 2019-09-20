@@ -1,7 +1,7 @@
 # About 
 ***
 
-### Kafka is a distributed streaming platform that is used publish and subscribe to streams of records. Kafka is used for fault tolerant storage. Kafka replicates topic log partitions to multiple servers. Kafka is designed to allow your apps to process records as they occur. Kafka is fast and uses IO efficiently by batching and compressing records. Kafka is used for decoupling data streams. Kafka is used to stream data into data lakes, applications, and real-time stream analytics systems.
+Kafka is a distributed streaming platform that is used publish and subscribe to streams of records. Kafka is used for fault tolerant storage. Kafka replicates topic log partitions to multiple servers. Kafka is designed to allow your apps to process records as they occur. Kafka is fast and uses IO efficiently by batching and compressing records. Kafka is used for decoupling data streams. Kafka is used to stream data into data lakes, applications, and real-time stream analytics systems.
 
 ![](https://kafka.apache.org/23/images/kafka-apis.png)
 
@@ -23,11 +23,11 @@
 
 ## Go to the Kafka home directory and execute the command
 
-### bin/zookeeper-server-start.sh config/zookeeper.properties ./bin/kafka-server-start.sh config/server.properties.
+bin/zookeeper-server-start.sh config/zookeeper.properties ./bin/kafka-server-start.sh config/server.properties.
 
 ## Stop the Kafka broker through the command
 
-### bin/zookeeper-server-stop.sh config/zookeeper.properties ./bin/kafka-server-stop.sh.
+ bin/zookeeper-server-stop.sh config/zookeeper.properties ./bin/kafka-server-stop.sh.
 
 # Commands
 ***
