@@ -38,7 +38,7 @@ cqlsh
 We should see something similar to this:
 Connected to Test Cluster at 127.0.0.1:9042.
 [cqlsh 5.0.1 | Cassandra 3.6 | CQL spec 3.4.2 | Native protocol v4] Use HELP for help.
-`https://www.liquidweb.com/kb/install-cassandra-ubuntu-16-04-lts/`
+
 
 # Cassandra Use Cases 
 
