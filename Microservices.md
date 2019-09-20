@@ -28,7 +28,6 @@
 
 **Upstream-Microservice**
 ***
-
 It takes the streaming data from twitter adapter.
 
  
