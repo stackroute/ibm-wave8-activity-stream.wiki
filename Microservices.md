@@ -26,6 +26,7 @@
 8. political-domain Microservice
 9. Downstream-Microservice
 
+
 **Upstream-Microservice**
 ***
 It takes the streaming data from twitter adapter.
