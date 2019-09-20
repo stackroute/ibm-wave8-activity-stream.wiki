@@ -1,6 +1,6 @@
-* Agriculture domain: *pesticide analysis *new pesticides *new machines/tools
+* Agriculture domain: pesticide analysis, new pesticides, new machines/tools
 
-* Health Issues: *Virus spreading statistics
+* Health Issues: Virus spreading statistics
 
 * Movies:Popularity of movies
 
@@ -34,5 +34,5 @@
 
 * https://www.exporttweet.com/twitter-hashtag-analytics-report
 
-* https://www.crunchbase.com/search/acquisitions(Stock prediction)
+* https://www.crunchbase.com/search/acquisitions (Stock prediction)
 
