@@ -29,28 +29,47 @@
 
 **Upstream-Microservice**
 ***
+
 It takes the streaming data from twitter adapter.
 
 **Data-cleaning Microservice**
 ***
+
 Receives data from upstream filters unnecessary properties and non-english texts from tweet entities and implements spell check on filtered tweet entity.
 
 **Sentimental Analysis Microservice**
 ***
+
 Takes the object from data-cleaning service and calculates the sentiment type and score using standford core NLP.
 
 **Login-Authentication Microservice**
 ***
+
 Takes username and password and logs in to respective domain dashboard
 
 **Feed-service Microservice**
 ***
+
 Takes tweet object from kafka topic and gives it to the front end respective dashboards
 
 **Notify-service Microservice**
 ***
+
 It notifies stakeholders with the mail.
 
 **ibm-domain Microservice**
+***
+
+It takes the analysed tweet entity from sentimental Analysis and classifies various domains into respective subDomains.
+
+**political-domain Microservice**
+***
+
+It takes the analysed tweet entity from sentimental Analysis and classifies various domains into respective subDomains.
+
+** Downstream-Microservice**
+***
+
+It will get the raw data from upstream and gets data from organisation domain and political domain and store it in cassandra.
 
 
