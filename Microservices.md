@@ -67,7 +67,7 @@ It takes the analysed tweet entity from sentimental Analysis and classifies vari
 
 It takes the analysed tweet entity from sentimental Analysis and classifies various domains into respective subDomains.
 
-** Downstream-Microservice**
+**Downstream-Microservice**
 ***
 
 It will get the raw data from upstream and gets data from organisation domain and political domain and store it in cassandra.
